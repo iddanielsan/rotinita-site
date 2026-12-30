@@ -90,3 +90,11 @@ regras de negócio/efeitos implícitos. Regras e orquestração ficam na aplica�
 migrations cuidam do schema/dados. Preservar transações, integridade, índices,
 unicidade, locks e SQL nativo de calendário. Não criar camadas/abstrações sem
 necessidade. Consultar [guia compartilhado](../guides.md) antes de implementar.
+
+## Cadastro e recuperação no aplicativo
+
+O texto local da política acompanha WS-098 e WS-099. Conferir a versão publicada e
+as declarações de privacidade antes de distribuir o cliente que exige o CPF do responsável.
+O callback de recuperação orienta a abrir o link original ou colá-lo em
+**Esqueci → Já tenho o link**. Manter a página sem análise de tráfego,
+sem propagação de fragmento e sem envio de tokens a terceiros.
